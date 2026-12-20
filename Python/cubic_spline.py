@@ -3,11 +3,11 @@ from common_imports import *
 # evaluate the Runge function with cubic spline
 def runge(x):
     return 1 / (1 + 25 * x**2) 
-x = np.linspance(-1, 1, 11)  
+x = np.linspace(-1, 1, 11)  
 y = runge(x)
 f_i = interpolate.interp1d(x, y, kind=3)
 
-xx = np.linspance(-1, 1, 100)
+xx = np.linspace(-1, 1, 100)
 fig, ax = plt.subplots(figsize=(8, 4))
 ax.plot(xx, runge(xx), 'k', lw=1, label="Runge's function")
 ax.plot(x, y, 'ro', label='sample points')

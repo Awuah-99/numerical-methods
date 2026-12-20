@@ -4,7 +4,7 @@ from common_imports import *
 x = np.array([1, 2, 3, 4])
 y = np.array([1, 3, 5, 4])
 
-"""deg = len(x) - 1
+deg = len(x) - 1
 # find the vandermond matrix for the power basis
 A = P.polynomial.polyvander(x, deg)
 c = la.solve(A, y) 
@@ -25,7 +25,7 @@ ax.legend(loc=4)
 ax.set_xticks(x)
 ax.set_ylabel(r"$y$", fontsize=18)
 ax.set_xlabel(r"$x$", fontsize=18)
-#plt.show()"""
+#plt.show()
 
 # we can use the Polynomial.fit(x, y, deg) / Chebyshev.fit
 
